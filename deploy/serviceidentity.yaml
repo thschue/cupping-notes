@@ -1,0 +1,9 @@
+apiVersion: platform.learncloudnative.eu/v1alpha1
+kind: ServiceIdentity
+metadata:
+  name: cupping-notes
+spec:
+  login:
+    public: true
+    redirectUris:
+      - https://cupping-notes.i.learncloudnative.eu/

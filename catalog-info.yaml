@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cupping-notes
+  description: "Tasting notes for every cup BeanScale roasts"
+  annotations:
+    github.com/project-slug: thschue/cupping-notes
+    backstage.io/kubernetes-id: cupping-notes
+  links:
+    - url: https://cupping-notes.i.learncloudnative.eu
+      title: cupping-notes
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/beanscale-developers
